@@ -20,7 +20,7 @@
 
 # 🧠 About Me
 
-* 🎓 B.Tech CSE (AI & ML) | 2nd Year
+* 🎓 B.Tech CSE (AI & ML) 
 * 🏗️ Building **real-world AI & automation projects**
 * 🏆 Hackathon Builder
 * 📈 Currently mastering **DSA + Development + AI workflows**
